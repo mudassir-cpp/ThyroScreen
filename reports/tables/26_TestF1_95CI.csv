@@ -1,0 +1,17 @@
+model,test_f1,ci_low,ci_high
+KNN_base,0.6808,0.6388,0.7212
+KNN_tuned,0.6955,0.6537,0.7344
+LogisticRegression_base,0.5259,0.4717,0.5754
+LogisticRegression_tuned,0.6683,0.6297,0.7047
+SVM_base,0.7748,0.7388,0.8103
+SVM_tuned,0.7716,0.7367,0.8063
+DecisionTree_base,0.9048,0.8801,0.928
+DecisionTree_tuned,0.9042,0.8805,0.9255
+RandomForest_base,0.8925,0.8669,0.9149
+RandomForest_tuned,0.9078,0.8827,0.9283
+NaiveBayes_base,0.4607,0.4051,0.5106
+NaiveBayes_tuned,0.474,0.4219,0.524
+NeuralNet_base,0.8062,0.7734,0.8387
+NeuralNet_tuned,0.7847,0.7504,0.8196
+SoftVoting,0.9099,0.8865,0.9305
+Stacking,0.9183,0.8954,0.9377

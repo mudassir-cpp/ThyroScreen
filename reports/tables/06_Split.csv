@@ -1,0 +1,5 @@
+split,rows,condition,no_condition,condition_%
+all,9162,2399,6763,26.18
+train,6413,1679,4734,26.18
+validation,1374,360,1014,26.2
+test,1375,360,1015,26.18

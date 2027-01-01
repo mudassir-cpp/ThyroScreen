@@ -1,0 +1,9 @@
+final,other,only_final_right,only_other_right,p_value
+RandomForest_tuned,KNN_tuned,140,16,0.0
+RandomForest_tuned,LogisticRegression_tuned,238,34,0.0
+RandomForest_tuned,SVM_tuned,120,25,0.0
+RandomForest_tuned,DecisionTree_tuned,24,22,0.883
+RandomForest_tuned,NaiveBayes_tuned,232,25,0.0
+RandomForest_tuned,NeuralNet_tuned,98,18,0.0
+RandomForest_tuned,SoftVoting,8,10,0.81453
+RandomForest_tuned,Stacking,3,11,0.05737

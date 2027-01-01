@@ -1,0 +1,10 @@
+stage,rows,columns,missing_cells
+Original dataset,9172,29,14633
+Invalid ages (>110) set to missing: 4,9172,29,14633
+Duplicate removal: 10 removed,9162,29,14590
+Dropped >60% missing: TBG,9162,28,5769
+Imputation (median; mode for categorical),9162,28,0
+Outlier treatment: none,9162,28,0
+Feature set: engineered,9162,31,0
+Encoding (train),6413,36,0
+Scaling: standard (train),6413,36,0

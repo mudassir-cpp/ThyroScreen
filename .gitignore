@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+models/
+~$*
+reports/Viva_Notes.docx
+data/thyroid0387.data

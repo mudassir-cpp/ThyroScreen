@@ -1,0 +1,65 @@
+model,split,class,precision,recall,f1-score,support
+KNN_base,test,0,0.8653,0.9557,0.9082,1015.0
+KNN_base,test,1,0.8228,0.5806,0.6808,360.0
+KNN_base,test,macro avg,0.8441,0.7681,0.7945,1375.0
+KNN_base,test,weighted avg,0.8542,0.8575,0.8487,1375.0
+KNN_tuned,test,0,0.8713,0.9537,0.9106,1015.0
+KNN_tuned,test,1,0.822,0.6028,0.6955,360.0
+KNN_tuned,test,macro avg,0.8466,0.7782,0.8031,1375.0
+KNN_tuned,test,weighted avg,0.8584,0.8618,0.8543,1375.0
+LogisticRegression_base,test,0,0.8163,0.9764,0.8892,1015.0
+LogisticRegression_base,test,1,0.8509,0.3806,0.5259,360.0
+LogisticRegression_base,test,macro avg,0.8336,0.6785,0.7075,1375.0
+LogisticRegression_base,test,weighted avg,0.8254,0.8204,0.7941,1375.0
+LogisticRegression_tuned,test,0,0.9045,0.8207,0.8605,1015.0
+LogisticRegression_tuned,test,1,0.5991,0.7556,0.6683,360.0
+LogisticRegression_tuned,test,macro avg,0.7518,0.7881,0.7644,1375.0
+LogisticRegression_tuned,test,weighted avg,0.8245,0.8036,0.8102,1375.0
+SVM_base,test,0,0.9046,0.9527,0.928,1015.0
+SVM_base,test,1,0.8431,0.7167,0.7748,360.0
+SVM_base,test,macro avg,0.8739,0.8347,0.8514,1375.0
+SVM_base,test,weighted avg,0.8885,0.8909,0.8879,1375.0
+SVM_tuned,test,0,0.9146,0.9281,0.9213,1015.0
+SVM_tuned,test,1,0.7884,0.7556,0.7716,360.0
+SVM_tuned,test,macro avg,0.8515,0.8418,0.8465,1375.0
+SVM_tuned,test,weighted avg,0.8815,0.8829,0.8821,1375.0
+DecisionTree_base,test,0,0.9638,0.9695,0.9666,1015.0
+DecisionTree_base,test,1,0.9124,0.8972,0.9048,360.0
+DecisionTree_base,test,macro avg,0.9381,0.9333,0.9357,1375.0
+DecisionTree_base,test,weighted avg,0.9503,0.9505,0.9504,1375.0
+DecisionTree_tuned,test,0,0.962,0.9714,0.9667,1015.0
+DecisionTree_tuned,test,1,0.9171,0.8917,0.9042,360.0
+DecisionTree_tuned,test,macro avg,0.9395,0.9315,0.9354,1375.0
+DecisionTree_tuned,test,weighted avg,0.9502,0.9505,0.9503,1375.0
+RandomForest_base,test,0,0.968,0.9537,0.9608,1015.0
+RandomForest_base,test,1,0.8747,0.9111,0.8925,360.0
+RandomForest_base,test,macro avg,0.9213,0.9324,0.9267,1375.0
+RandomForest_base,test,weighted avg,0.9436,0.9425,0.9429,1375.0
+RandomForest_tuned,test,0,0.9657,0.9695,0.9676,1015.0
+RandomForest_tuned,test,1,0.9129,0.9028,0.9078,360.0
+RandomForest_tuned,test,macro avg,0.9393,0.9361,0.9377,1375.0
+RandomForest_tuned,test,weighted avg,0.9518,0.952,0.9519,1375.0
+NaiveBayes_base,test,0,0.8023,0.9596,0.8739,1015.0
+NaiveBayes_base,test,1,0.7453,0.3333,0.4607,360.0
+NaiveBayes_base,test,macro avg,0.7738,0.6465,0.6673,1375.0
+NaiveBayes_base,test,weighted avg,0.7874,0.7956,0.7657,1375.0
+NaiveBayes_tuned,test,0,0.8051,0.9645,0.8776,1015.0
+NaiveBayes_tuned,test,1,0.7736,0.3417,0.474,360.0
+NaiveBayes_tuned,test,macro avg,0.7893,0.6531,0.6758,1375.0
+NaiveBayes_tuned,test,weighted avg,0.7968,0.8015,0.772,1375.0
+NeuralNet_base,test,0,0.927,0.9389,0.9329,1015.0
+NeuralNet_base,test,1,0.8213,0.7917,0.8062,360.0
+NeuralNet_base,test,macro avg,0.8742,0.8653,0.8696,1375.0
+NeuralNet_base,test,weighted avg,0.8994,0.9004,0.8998,1375.0
+NeuralNet_tuned,test,0,0.9111,0.9488,0.9295,1015.0
+NeuralNet_tuned,test,1,0.8365,0.7389,0.7847,360.0
+NeuralNet_tuned,test,macro avg,0.8738,0.8438,0.8571,1375.0
+NeuralNet_tuned,test,weighted avg,0.8915,0.8938,0.8916,1375.0
+SoftVoting,test,0,0.9639,0.9734,0.9686,1015.0
+SoftVoting,test,1,0.9229,0.8972,0.9099,360.0
+SoftVoting,test,macro avg,0.9434,0.9353,0.9392,1375.0
+SoftVoting,test,weighted avg,0.9532,0.9535,0.9532,1375.0
+Stacking,test,0,0.9668,0.9764,0.9716,1015.0
+Stacking,test,1,0.9314,0.9056,0.9183,360.0
+Stacking,test,macro avg,0.9491,0.941,0.9449,1375.0
+Stacking,test,weighted avg,0.9576,0.9578,0.9576,1375.0

@@ -1,0 +1,12 @@
+item,value
+final_model,RandomForest_tuned
+params,"{'max_depth': 18, 'max_features': 0.4, 'min_samples_leaf': 1, 'n_estimators': 200}"
+imputation,median
+outlier,none
+scaling,standard
+feature_set,engineered
+features,"['age', 'sex', 'on_thyroxine', 'query_on_thyroxine', 'on_antithyroid', 'sick', 'pregnant', 'thyroid_surgery', 'I131_treatment', 'query_hypothyroid', 'query_hyperthyroid', 'lithium', 'goitre', 'tumor', 'hypopituitary', 'psych', 'TSH_measured', 'TSH', 'T3_measured', 'T3', 'TT4_measured', 'TT4', 'T4U_measured', 'T4U', 'FTI_measured', 'FTI', 'TBG_measured', 'referral_source', 'T3_TT4_ratio', 'TSH_FTI_ratio', 'tests_done']"
+dropped,['TBG']
+neural_net_epochs,56
+duplicates,10
+bad_ages,4

@@ -1,0 +1,9 @@
+group (a record can be in more than one),records
+hyperthyroid (A-D),241
+hypothyroid (E-H),667
+binding protein (I-J),414
+general health (K),573
+replacement therapy (L-N),355
+antithyroid treatment (O-Q),34
+miscellaneous (R-T),282
+none (-),6771

@@ -1,0 +1,11 @@
+item,value
+Name,Thyroid Disease (thyroid0387)
+Source,"UCI Machine Learning Repository, id 102"
+Provider,"Garvan Institute, Sydney; donated by J. Ross Quinlan"
+Link,https://archive.ics.uci.edu/dataset/102/thyroid+disease
+DOI,10.24432/C5D010
+License,CC BY 4.0
+Records,9172
+Features,29
+Period,1984 to early 1987
+Target,"thyroid_condition: 1 = any diagnostic comment, 0 = '-' (none)"
